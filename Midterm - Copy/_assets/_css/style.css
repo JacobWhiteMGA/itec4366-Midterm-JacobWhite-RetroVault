@@ -1,0 +1,143 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+
+.hero {
+    background-color: black;
+    color: darkred;
+    padding: 70px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    border: 3px solid darkred;
+}
+
+
+.hero h1 {
+    font-size: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+.hero p {
+    font-size: 20px;
+    color: white;
+}
+
+
+
+.navbar {
+    border: 2px solid darkred;
+}
+
+
+
+.navbar-brand {
+    color: darkred !important;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+
+
+.nav-link {
+    color: white !important;
+}
+
+
+
+.nav-link:hover {
+    color: darkred !important;
+}
+
+
+
+.btn-primary {
+    background-color: darkred;
+    border-color: darkred;
+    color: white;
+}
+
+
+
+.btn-primary:hover {
+    background-color: darkred;
+    border-color: darkred;
+}
+
+
+
+.card {
+    background-color: #222;
+    color: white;
+    border: 2px solid red;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 15px red;
+}
+
+
+
+.card-title {
+    color: red;
+    font-weight: bold;
+}
+
+
+
+.card img {
+    max-height: 400px;
+    object-fit: contain;
+    background-color: black;
+}
+
+
+
+.search-box {
+    margin-bottom: 30px;
+}
+
+
+
+.form-control {
+    background-color: #222;
+    color: white;
+    border: 2px solid red;
+}
+
+
+
+.form-control:focus {
+    background-color: #222;
+    color: white;
+    border-color: red;
+}
+
+
+
+.alert {
+    background-color: #222;
+    color: white;
+    border: 2px solid red;
+}
+
+
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    color: red;
+    border-top: 2px solid darkred;
+}
